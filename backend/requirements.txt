@@ -1,0 +1,13 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pydantic-settings==2.7.1
+chromadb-client==0.5.23
+redis==5.2.1
+google-genai==1.52.0
+PyMuPDF==1.25.1
+python-docx==1.1.2
+pytesseract==0.3.13
+Pillow==11.1.0
+openai
+pytest
